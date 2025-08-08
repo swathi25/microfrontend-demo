@@ -1,0 +1,13 @@
+{
+  "name": "microfrontend-tailwind",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently \"npm run start:host\" \"npm run start:remote\"",
+    "start:host": "cd Host && npm run dev",
+    "start:remote": "cd Remote && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
